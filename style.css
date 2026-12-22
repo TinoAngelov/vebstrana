@@ -1,92 +1,120 @@
 *{
-    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    
+    box-sizing: border-box;
 }
-
-
 body{
-      font-family: "Pixelify Sans", sans-serif;
-  font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    background-color: #000000;
-    color: #16FF00
+    font-family: 'Pixelify Sans', sans-serif;
+      background-color: black;
+   background-color: #ffffff;
+  background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px);
+  background-size: 24px 24px
+}
+img{
+    display: block;
+    max-width: 100%;
+}
+/* shared aligned container( aligns logo hero and cards on the same line) */
+.container{
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
 }
 
+/* navbar and mobile menu */
 .navbar{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px;
-    background-color: #000000;
-    color: white;
     position: relative;
+    display: flex;
+    align-items: center;
+    height: 80px;
+    max-width: 1100px;
+    width: 100%;
+    justify-content: space-between;
 }
-.logo{
-    font-size: 1.5rem;
-    font-weight: bold;
-    color: white;
-    text-decoration: none;
-}
+
 .logo img{
-    height: 70px;
+    height: 60px;
     width: auto;
-    display: block;
 }
 .nav-links{
     display: flex;
-    gap: 1.5rem;
-}
-.nav-links a{
-    text-decoration: none;
-    color: #16FF00;
-    font-size: larger;
-}
-.nav-links a:hover{
-    color: #38bdf8;
+    gap: 20px;
 }
 .menu-checkbox, .menu-toggle{
     display: none;
 }
-@media(max-width: 760px){
-    .menu-toggle{
-        display: block;
-        font-size: 1.75rem;
-        cursor: pointer;
-        user-select: none;
-    }
-    .nav-links{
-        display: none;
-        flex-direction: column;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background-color: #1e293b;
-        padding: 1rem 2rem;
-        gap: 1rem;
-    }
-     .menu-checkbox:checked ~ .nav-links {
-    display: flex;
-  }
+.nav-links a{
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 24px;
+     transition: transform 0.2s ease, ease;
 }
-.hero-section{
-    padding-top: 20px;
+.nav-links a:hover{
+    transform: scale(1.2);
+    color: orange;
+}
 
+/* hero section */
+.hero-section{
+    padding: 100px 0;
 }
-.container{
-    max-width: 1000px;
-    width: 90%;
-    margin: 0 auto;
-}
-.container-title{
-    text-align: left;
+.hero-section h1{
+    font-size: 48px;
     margin-bottom: 20px;
 }
-.container-body{
-    line-height: 1.5;
-    font-size: large;
-    color: #FFED00;
+.container-body {
+    font-size: 20px;
+    color: #4b5563
+}
+.container-body p{
+    color: orange;
+}
+/* cards section */
+.trending{
+    padding: 50px 0;
+}
+.trending h2{
+    font-size: 36px;
+    padding-bottom: 30px;
+}
+
+.cardsContainer{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+.card{
+    flex: 1 1 240px;
+    padding: 100px;
+    background-color: #f5f5f5;
+    border: 2px solid #333;
+     transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.card:hover {
+  transform: scale(1.1);
+  border-color: orange;
+}
+/*footer section */
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-top:30px;
+    padding-bottom: 30px;
+    border-top: 2px solid white;
+    background-color: #333;
+    color: white;
+    width: 100%;
+}
+.footer-links {
+    display: flex;
+    gap: 20px;
+}
+.footer-links a{
+    text-decoration: none;
+    color: white;
 }

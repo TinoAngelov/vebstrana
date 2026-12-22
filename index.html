@@ -3,28 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Home | My Site</title>
+    
+    <!-- 1. Load Google Font FIRST -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+    <!-- 2. Load your CSS SECOND -->
     <link rel="stylesheet" href="style.css">
-   
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
-
 </head>
 <body>
-    <header class="navbar"> 
-        <a href="#" class="logo"><img src="/images/pixel-logo-transparent.png"></a>
+    <header class="navbar container"> 
+        <a href="index.html" class="logo"><img src="/images/pixel-logo-transparent.png" ></a>
 
         <input type="checkbox" id="menu-checkbox" class="menu-checkbox">
-        <label for="menu-check-box" class="menu-toggle" aria-label="toggle-menu">&#9776;</label>
+        <label for="menu-checkbox" class="menu-toggle" aria-label="toggle-menu">&#9776;</label>
    
         <nav class="nav-links">
-            <a href="#home">Home</a> 
-            <a href="#about">About</a> 
-            <a href="#services">Services</a> 
-            <a href="#contact">Contact</a> 
-
-
+            <a href="about.html">About</a> 
+            <a href="articles.html">Articles</a> 
+            <a href="contact.html">Contact</a> 
         </nav>
     </header>
     
@@ -36,14 +34,59 @@
                 </div>
                 
                 <div class="container-body">
-                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ratione illo perspiciatis maxime repellat autem, voluptates ducimus excepturi et? Ratione a doloremque dolores eos exercitationem explicabo architecto saepe quaerat delectus? Eaque! Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat mollitia expedita ex est nihil voluptates harum? Quibusdam quis quas corrupti rerum accusamus, quod doloribus quo impedit repellat rem qui assumenda Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempora ea perspiciatis, at expedita enim dolor debitis suscipit quaerat sequi sint, possimus vitae ipsum molestias explicabo dolore. Non provident voluptate distinctio.</p>
-                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ratione illo perspiciatis maxime repellat autem, voluptates ducimus excepturi et? Ratione a doloremque dolores eos exercitationem explicabo architecto saepe quaerat delectus? Eaque! Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat mollitia expedita ex est nihil voluptates harum? Quibusdam quis quas corrupti rerum accusamus, quod doloribus quo impedit repellat rem qui assumenda Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempora ea perspiciatis, at expedita enim dolor debitis suscipit quaerat sequi sint, possimus vitae ipsum molestias explicabo dolore. Non provident voluptate distinctio.</p>
-                    <p>Ratione illo perspiciatis maxime repellat autem, voluptates ducimus excepturi et? Ratione a doloremque dolores eos exercitationem explicabo architecto saepe quaerat delectus? Eaque! Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat mollitia expedita ex est nihil voluptates harum? Quibusdam quis quas corrupti rerum accusamus, quod doloribus quo impedit repellat rem qui assumenda Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempora ea perspiciatis, at expedita enim dolor debitis suscipit quaerat sequi sint, possimus vitae ipsum molestias explicabo dolore. Non provident voluptate distinctio.</p>
-
+                    <h2>Hello, I am currently working on this site.</h2>
+                    <p>I will create a blog site for some topic, I haven't got the topic still</p>
              </div>
             </div>
         </section>
+
+
+            <section class="trending">
+        <div class="container trendingContainer">
+                <h2>Trending Articles</h2>
+            <div class="cardsContainer">
+
+                <div class="card">
+                    <h3>Article 1</h3>
+                    <p>Description for Article 1</p>
+                </div>
+                <div class="card">
+                    <h3>Article 1</h3>
+                    <p>Description for Article 1</p>
+                </div>
+                <div class="card">
+                    <h3>Article 1</h3>
+                    <p>Description for Article 1</p>    
+                </div>
+                <div class="card">
+                    <h3>Article 1</h3>
+                    <p>Description for Article 1</p>    
+                </div>
+                  <div class="card">
+                    <h3>Article 1</h3>
+                    <p>Description for Article 1</p>    
+                </div>
+                
+            </div>
+        </div>
+                    
+       
+    </section>
     </main>
+    
+
+    <footer class="footer container">
+    
+            <p>&copy; 2026 My Site. All rights reserved.</p>
+            
+            <div class="footer-links">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="about.html">About</a>
+                 <a href="articles.html">Articles</a> 
+                <a href="contact.html">Contact</a>
+            </div>
+        
+    </footer>
 
    
 </body>
